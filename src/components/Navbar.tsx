@@ -24,7 +24,7 @@ const Navbar = () => {
       <div className="container mx-auto px-6 lg:px-16 flex items-center justify-between h-16">
         <a href="#" className="flex items-center gap-2 font-mono text-sm font-semibold text-primary">
           <Terminal className="w-4 h-4" />
-          <span>antoniocarlos.dev</span>
+          <span>antoniojunior.dev</span>
         </a>
 
         <ul className="hidden md:flex gap-6">
